@@ -35,6 +35,7 @@ A curated list of awesome resources related to Outer Space
 
 * [arXiv.org](http://arxiv.org/) - Open access to 1,028,481 e-prints in Physics, Mathematics, Computer Science, Quantitative Biology, Quantitative Finance and Statistics
 * [NASA Technical Reports Server](http://ntrs.nasa.gov/search.jsp) - Providing Acess to NASA's Technolo, Research, and Science
+* [Space Atlas](https://spaceatlas.space/open-data) - Open dataset (CC BY 4.0, CSV/JSON) of 3,100+ verified space organisations in 116 countries: companies, startups, agencies, research centres and spaceports, with type, headquarters location and sectors. Archived on [Zenodo](https://doi.org/10.5281/zenodo.24663617).
 
 ### Research
 
