@@ -68,6 +68,7 @@ A curated list of awesome resources related to Outer Space
 * [McGill Institute for Aerospace Engineering](https://www.mcgill.ca/miae/mcgill-institute-aerospace-engineering) - This training program will prepare graduate-level engineering students to step directly into industry from university research projects, thereby helping to maintain and expand Canada's strong presence in the global aerospace industry.
 * [Aerospace education in Quebec](http://www.investquebec.com/international/en/industries/aerospace/cutting-edge-training.html) - When it comes to training engineers, technicians and specialized workers, Québec has partnered with key industry players to develop training programs adapted to industry needs.
 * [List of Aerospace Universities and Colleges in the U.S.](http://study.com/aerospace_universities.html) - Students looking to earn a degree in aerospace engineering must consider a few things when choosing a school, such as aerospace programs available, research and work-study opportunities and a university's accreditation status.
+* [Night Sky Lab](https://cosmos.choinssam.com/en/) - Free browser simulator for school astronomy lessons: a 3D Moon built from LRO imagery, moon phases, solar system scale, constellations, seasons, tides and eclipses. No install or login, available in 10+ languages.
 
 ### Collective Research
 
