@@ -30,6 +30,7 @@ A curated list of awesome resources related to Outer Space
 ### Software
 * [NASA Software Catalogue](https://software.nasa.gov) - An extensive portfolio of software products for a wide variety of technical applications, with varying licenses ranging from Open Source to Government Only.
 * [Public Domain Aeronautical Software](http://www.pdas.com/aerosoft.html) - A list of Public Domain Aeronautical Softwares.
+* [Second-Shadow](https://github.com/nazeeh111/Second-Shadow) - Open-source stellar occultation campaign planner and asteroid-moon null-result exclusion checker (MIT).
 
 ### Reference
 
