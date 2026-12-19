@@ -99,6 +99,7 @@ A curated list of awesome resources related to Outer Space
 
 * [StackExchange Space Exploration](https://space.stackexchange.com/) - A network of questions and answers around Space Exploration.
 * [SpaceHack](http://spacehack.org/) - A directory of ways to participate in space exploration.
+* [AuroraOval](https://auroraoval.com/) - Live aurora forecast pairing NOAA solar-wind Bz, Kp index, and OVATION oval data with hourly cloud cover plus open JSON API and MCP endpoints.
 
 ### Other space-related lists at GitHub
 
