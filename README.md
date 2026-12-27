@@ -69,6 +69,8 @@ A curated list of awesome resources related to Outer Space
 * [Aerospace education in Quebec](http://www.investquebec.com/international/en/industries/aerospace/cutting-edge-training.html) - When it comes to training engineers, technicians and specialized workers, Québec has partnered with key industry players to develop training programs adapted to industry needs.
 * [List of Aerospace Universities and Colleges in the U.S.](http://study.com/aerospace_universities.html) - Students looking to earn a degree in aerospace engineering must consider a few things when choosing a school, such as aerospace programs available, research and work-study opportunities and a university's accreditation status.
 
+* [Scivra](https://scivra.com) - 122 interactive 3D science labs (physics, chemistry, biology) for high-school students in the browser, 11 languages; 3 labs free without login, freemium ($7.99/mo).
+
 ### Collective Research
 
 * [Milky Way Project](http://milkywayproject.org/) - A project where you can help create a better understanding of how the Milky Way evolves over time and potentially make new unexpected scientific discoveries.
